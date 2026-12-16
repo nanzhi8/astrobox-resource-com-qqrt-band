@@ -14,7 +14,7 @@
       "media/Vela_Virtual_Device2-2026-11-01-16-52-42.png"
     ],
     "icon": "media/icon-6-neon.png",
-    "cover": "media/screenshot_20261118_204156.jpg",
+    "cover": "media/556837.webp",
     "author": [
       {
         "name": "nanzhi1",
@@ -37,60 +37,101 @@
       "title": "QQ机器人管理",
       "url": "https://q.qq.com/qqbot/",
       "icon": "globe"
+    },
+    {
+      "title": "新托管",
+      "url": "https://qqrt-chat-server.app.workbuddy.host/?sharecode=ZUYQNWMLWR",
+      "icon": "globe"
     }
   ],
   "downloads": {
     "xmb9p": {
-      "version": "4.12.7",
-      "file_name": "downloads/com.qqrt.band.release.4.12.7.rpk",
-      "versionCode": 101,
+      "version": "4.14.28",
+      "file_name": "downloads/QQRT_4.14.28.rpk",
+      "versionCode": 128,
       "updatelogs": [
         {
-          "version": "4.11.10",
-          "content": "修复已知问题 增加群管理功能"
+          "version": "4.14.28",
+          "content": "加了大量内容"
         }
       ]
     },
     "xmb10p": {
-      "version": "4.12.7",
-      "file_name": "downloads/com.qqrt.band.release.4.12.7.rpk",
-      "versionCode": 101,
+      "version": "4.14.28",
+      "file_name": "downloads/QQRT_4.14.28.rpk",
+      "versionCode": 128,
       "updatelogs": [
         {
-          "version": "",
-          "content": "修复已知问题 增加群管理功能 （需要fetch插件）"
+          "version": "4.14.28",
+          "content": "加了大量内容"
         }
       ]
     },
     "xmws5": {
-      "version": "4.12.7",
-      "file_name": "downloads/com.qqrt.band.release.4.12.7.rpk",
-      "versionCode": 101
+      "version": "4.14.28",
+      "file_name": "downloads/QQRT_4.14.28.rpk",
+      "versionCode": 128,
+      "updatelogs": [
+        {
+          "version": "4.14.28",
+          "content": "加了大量内容"
+        }
+      ]
     },
     "xmws4": {
-      "version": "4.12.7",
-      "file_name": "downloads/com.qqrt.band.release.4.12.7.rpk",
-      "versionCode": 101
+      "version": "4.14.28",
+      "file_name": "downloads/QQRT_4.14.28.rpk",
+      "versionCode": 128,
+      "updatelogs": [
+        {
+          "version": "4.14.28",
+          "content": "加了大量内容"
+        }
+      ]
     },
     "xmrw5": {
-      "version": "4.12.8",
-      "file_name": "downloads/QQRT_4.12.8_RW6_fix.rpk",
-      "versionCode": 102
+      "version": "4.14.28",
+      "file_name": "downloads/QQRT_4.14.28.rpk",
+      "versionCode": 128,
+      "updatelogs": [
+        {
+          "version": "4.14.28",
+          "content": "加了大量内容"
+        }
+      ]
     },
     "xmrw5xring": {
-      "version": "4.12.8",
-      "file_name": "downloads/QQRT_4.12.8_RW6_fix.rpk",
-      "versionCode": 102
+      "version": "4.14.28",
+      "file_name": "downloads/QQRT_4.14.28.rpk",
+      "versionCode": 128,
+      "updatelogs": [
+        {
+          "version": "4.14.28",
+          "content": "加了大量内容"
+        }
+      ]
     },
     "xmrw6": {
-      "version": "4.12.8",
-      "file_name": "downloads/QQRT_4.12.8_RW6_fix.rpk",
-      "versionCode": 102
+      "version": "4.14.28",
+      "file_name": "downloads/QQRT_4.14.28.rpk",
+      "versionCode": 128,
+      "updatelogs": [
+        {
+          "version": "4.14.28",
+          "content": "加了大量内容"
+        }
+      ]
     },
     "xmws3": {
-      "version": "4.12.7",
-      "file_name": "downloads/com.qqrt.band.release.4.12.7（最新版软件.rpk",
-      "versionCode": 101
+      "version": "4.14.28",
+      "file_name": "downloads/QQRT_4.14.28.rpk",
+      "versionCode": 128,
+      "updatelogs": [
+        {
+          "version": "4.14.28",
+          "content": "加了大量内容"
+        }
+      ]
     }
   },
   "ext": {}
