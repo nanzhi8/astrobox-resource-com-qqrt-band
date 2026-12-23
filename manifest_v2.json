@@ -46,9 +46,9 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "4.14.41",
-      "file_name": "downloads/QQRT_4.14.41_Release_1797828758868.rpk",
-      "versionCode": 141,
+      "version": "4.14.42",
+      "file_name": "downloads/QQRT_4.14.42_v2.rpk",
+      "versionCode": 142,
       "updatelogs": [
         {
           "version": "4.14.28",
@@ -57,9 +57,9 @@
       ]
     },
     "xmb10p": {
-      "version": "4.14.41",
-      "file_name": "downloads/QQRT_4.14.41_Release_1797828758868.rpk",
-      "versionCode": 141,
+      "version": "4.14.42",
+      "file_name": "downloads/QQRT_4.14.42_v2.rpk",
+      "versionCode": 142,
       "updatelogs": [
         {
           "version": "4.14.28",
@@ -68,9 +68,9 @@
       ]
     },
     "xmws5": {
-      "version": "4.14.41",
-      "file_name": "downloads/QQRT_4.14.41_Release_1797828758868.rpk",
-      "versionCode": 141,
+      "version": "4.14.42",
+      "file_name": "downloads/QQRT_4.14.42_v2.rpk",
+      "versionCode": 142,
       "updatelogs": [
         {
           "version": "4.14.28",
@@ -79,9 +79,9 @@
       ]
     },
     "xmws4": {
-      "version": "4.14.41",
-      "file_name": "downloads/QQRT_4.14.41_Release_1797828758868.rpk",
-      "versionCode": 141,
+      "version": "4.14.42",
+      "file_name": "downloads/QQRT_4.14.42_v2.rpk",
+      "versionCode": 142,
       "updatelogs": [
         {
           "version": "4.14.28",
@@ -90,9 +90,9 @@
       ]
     },
     "xmrw5": {
-      "version": "4.14.41",
-      "file_name": "downloads/QQRT_4.14.41_Release_1797828758868.rpk",
-      "versionCode": 141,
+      "version": "4.14.42",
+      "file_name": "downloads/QQRT_4.14.42_v2.rpk",
+      "versionCode": 142,
       "updatelogs": [
         {
           "version": "4.14.28",
@@ -101,9 +101,9 @@
       ]
     },
     "xmrw5xring": {
-      "version": "4.14.41",
-      "file_name": "downloads/QQRT_4.14.41_Release_1797828758868.rpk",
-      "versionCode": 141,
+      "version": "4.14.42",
+      "file_name": "downloads/QQRT_4.14.42_v2.rpk",
+      "versionCode": 142,
       "updatelogs": [
         {
           "version": "4.14.28",
@@ -112,9 +112,9 @@
       ]
     },
     "xmrw6": {
-      "version": "4.14.41",
-      "file_name": "downloads/QQRT_4.14.41_Release_1797828758868.rpk",
-      "versionCode": 141,
+      "version": "4.14.42",
+      "file_name": "downloads/QQRT_4.14.42_v2.rpk",
+      "versionCode": 142,
       "updatelogs": [
         {
           "version": "4.14.28",
@@ -123,9 +123,9 @@
       ]
     },
     "xmws3": {
-      "version": "4.14.41",
-      "file_name": "downloads/QQRT_4.14.41_Release_1797828758868.rpk",
-      "versionCode": 141,
+      "version": "4.14.42",
+      "file_name": "downloads/QQRT_4.14.42_v2.rpk",
+      "versionCode": 142,
       "updatelogs": [
         {
           "version": "4.14.28",
@@ -136,7 +136,7 @@
   },
   "ext": {
     "forceUpdate": {
-      "version": "4.14.41",
+      "version": "4.14.42",
       "strategy": "prompt"
     }
   }
